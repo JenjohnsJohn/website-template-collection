@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two local business landing page templates</title>
+<style>
+*{box-sizing:border-box}
+body{margin:6vh auto;padding:0 6%;max-width:1080px;font:18px/1.6 system-ui;color:#172e35;background:#f8f6f1}
+button,input,select{padding:.75em 1em;font:inherit;border:1px solid #678;border-radius:.5em}
+button{color:white;background:#174e43;cursor:pointer}
+:focus-visible{outline:3px solid #ac440a;outline-offset:4px}
+article{margin-top:2rem;padding:7%;background:#ffe5bd;color:#6b2e0d}h1{font:clamp(3rem,8vw,7rem)/.95 Georgia;margin:2rem 0}
+#studio{background:#143f35;color:#e0ffbc}#studio h1{font-family:system-ui;letter-spacing:-.06em}a{color:inherit}</style></head>
+<body><main><label for="kind">Preview</label> <select id="kind"><option value="bakery">Bakery</option><option value="studio">Studio</option></select>
+<article id="bakery"><small>FLOUR &amp; FIELD · BERLIN</small><h1>Slow mornings.<br>Fresh bread.</h1><p>Rye sourdough · €6<br>Cardamom bun · €3</p><a href="mailto:hello@bakery.example">Reserve a loaf</a></article>
+<article id="studio" hidden><small>FORM STUDIO · BERLIN</small><h1>Find room<br>to move.</h1><p>Foundation class · 45 minutes<br>Wednesday at 18:00 · €18</p><a href="mailto:hello@studio.example">Request a place</a></article></main>
+<script src="demo.js"></script></body></html>
